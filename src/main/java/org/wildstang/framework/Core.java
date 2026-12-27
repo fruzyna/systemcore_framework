@@ -86,14 +86,14 @@ public class Core extends WsTelemetry {
     }
 
     /**
-     * Called on disabledExit() to signal that the robot has been enabled.
+     * Called on disabledEnd() to signal that the robot has been enabled.
      */
     public void onEnabled() {
         Log.danger("Robot enabled");
     }
 
     /**
-     * Called on disabledInit() to signal that the robot has been disabled.
+     * Called on disabledStart() to signal that the robot has been disabled.
      */
     public void onDisabled() {
         Log.info("Robot disabled");

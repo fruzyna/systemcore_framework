@@ -31,12 +31,12 @@ public class Robot extends OpModeRobot {
     }
 
     @Override
-    public void disabledExit() {
+    public void disabledEnd() {
         Core.getInstance().onEnabled();
     }
 
     @Override
-    public void disabledInit() {
+    public void disabledStart() {
         Core.getInstance().onDisabled();
     }
 
@@ -54,7 +54,7 @@ public class Robot extends OpModeRobot {
     }
 
     @Override
-    public void simulationInit() {
+    public void simulationStart() {
         Log.info("Simulation connected");
     }
 }
